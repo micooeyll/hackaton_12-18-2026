@@ -13,7 +13,7 @@
 
 ---
 
-**InCampus** (`incampus-gp`) is a mobile-first, bilingual (**TR / ENG**) web prototype built for the **CIU Inter-University Hackathon 2026 (Hack the Campus)** that simplifies everyday university life while lowering the environmental footprint of campus operations.
+**InCampus** (`incampus-gp`) is a mobile-first, bilingual (**TR / ENG**) web prototype built in **5 hours** by **Yiğit Alpaslan**, **Hamide Eylül Miçooğulları**, and **İsmail Ege Efendioğlu** for the **CIU Inter-University Hackathon 2026 (Hack the Campus)** that simplifies everyday university life while lowering the environmental footprint of campus operations.
 
 ## Why InCampus?
 
